@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:web-production-cdfa0.up.railway.app)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:www.googleapis.com)",
+      "Bash(yt-dlp --list-subs --skip-download \"https://www.youtube.com/watch?v=_ug9u2j0CRc\")",
+      "Bash(yt-dlp --write-auto-subs --sub-langs \"tr-orig,tr\" --sub-format vtt --skip-download -o \"subs/%\\(id\\)s.%\\(ext\\)s\" \"https://www.youtube.com/watch?v=_ug9u2j0CRc\")",
+      "Bash(python -c ' *)",
+      "Bash(python list_videos.py)"
+    ]
+  }
+}

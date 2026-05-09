@@ -1,0 +1,26 @@
+# Çevre değişkenleri ve hassas dosyalar
+.env
+cookies.txt
+
+# Veritabanı
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Altyazı önbelleği
+subs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

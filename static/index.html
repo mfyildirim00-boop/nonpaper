@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Non Paper — Arama</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-np">NP</span>
+        <span class="logo-text">non paper</span>
+      </div>
+      <nav>
+        <button class="nav-btn active" data-tab="search">Arama</button>
+        <button class="nav-btn" data-tab="claims">İddialar</button>
+        <button class="nav-btn" data-tab="roadmap">Yol Haritası</button>
+        <button class="nav-btn" data-tab="glossary">Sözlük</button>
+        <button class="nav-btn" data-tab="videos">Videolar</button>
+        <button class="nav-btn" data-tab="about">Hakkında</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ARAMA SAYFASI -->
+  <main id="tab-search" class="tab active">
+    <section class="search-hero">
+      <h1>906 videoda ara</h1>
+      <p class="subtitle">Siyaset · Ekonomi · Uluslararası İlişkiler · Tarih</p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Ne arıyorsunuz? (ör: sokak köpekleri, NATO, seçim)"
+          autocomplete="off"
+          autofocus
+        />
+        <button id="search-btn" aria-label="Ara">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="search-modes">
+        <label class="mode-chip">
+          <input type="radio" name="mode" value="transcript" checked /> Transkript içinde
+        </label>
+        <label class="mode-chip">
+          <input type="radio" name="mode" value="title" /> Başlıkta
+        </label>
+      </div>
+
+      <div class="quick-chips" id="quick-chips">
+        <span class="quick-chips-label">Popüler:</span>
+        <button class="quick-chip" data-q="sokak köpekleri">Sokak köpekleri</button>
+        <button class="quick-chip" data-q="enflasyon">Enflasyon</button>
+        <button class="quick-chip" data-q="NATO">NATO</button>
+        <button class="quick-chip" data-q="seçim">Seçim</button>
+        <button class="quick-chip" data-q="ACM">ACM</button>
+        <button class="quick-chip" data-q="Atatürk">Atatürk</button>
+        <button class="quick-chip" data-q="Erdoğan">Erdoğan</button>
+        <button class="quick-chip" data-q="Suriye">Suriye</button>
+      </div>
+
+      <div class="hero-stats" id="hero-stats"></div>
+    </section>
+
+    <section id="search-results" class="results-section hidden">
+      <div class="results-header">
+        <span id="results-count"></span>
+        <span id="results-mode-label"></span>
+      </div>
+      <div id="results-grid" class="results-grid"></div>
+      <div id="no-results" class="no-results hidden">
+        <p>Sonuç bulunamadı.</p>
+        <p class="hint">Farklı kelimeler veya "Başlıkta" modunu deneyin.</p>
+      </div>
+    </section>
+
+    <div id="search-loading" class="loading hidden">
+      <div class="spinner"></div>
+      <span>Aranıyor...</span>
+    </div>
+  </main>
+
+  <!-- VİDEOLAR SAYFASI -->
+  <main id="tab-videos" class="tab hidden">
+    <section class="page-header">
+      <h2>Video Arşivi</h2>
+      <div class="video-search-wrap">
+        <input type="text" id="video-filter" placeholder="Videolarda filtrele..." autocomplete="off" />
+      </div>
+    </section>
+
+    <div id="videos-stats" class="stats-bar"></div>
+    <div id="videos-grid" class="videos-grid"></div>
+
+    <div id="videos-loading" class="loading">
+      <div class="spinner"></div>
+      <span>Yükleniyor...</span>
+    </div>
+
+    <div class="pagination" id="pagination"></div>
+  </main>
+
+  <!-- İDDİALAR SAYFASI -->
+  <main id="tab-claims" class="tab hidden">
+    <section class="page-header">
+      <div>
+        <h2>İddialar &amp; Tahminler</h2>
+        <p class="page-subtitle">Kanalın yaptığı öngörülerin gerçekleşme takibi</p>
+      </div>
+      <button class="admin-toggle" id="admin-toggle">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        Yeni İddia
+      </button>
+    </section>
+
+    <div class="claims-stats" id="claims-stats"></div>
+
+    <div class="claims-filters">
+      <div class="status-tabs" id="status-tabs">
+        <button class="status-tab active" data-status="">Tümü</button>
+        <button class="status-tab" data-status="pending">⏳ Bekleyen</button>
+        <button class="status-tab" data-status="realized">✓ Gerçekleşen</button>
+        <button class="status-tab" data-status="failed">✗ Yanlış</button>
+        <button class="status-tab" data-status="partial">◐ Kısmen</button>
+      </div>
+      <div class="other-filters">
+        <select id="category-filter">
+          <option value="">Tüm konular</option>
+          <option value="siyaset">Siyaset</option>
+          <option value="ekonomi">Ekonomi</option>
+          <option value="dış">Dış politika</option>
+          <option value="sosyal">Sosyal</option>
+          <option value="diğer">Diğer</option>
+        </select>
+        <select id="year-filter">
+          <option value="">Tüm yıllar</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+          <option value="2021">2021</option>
+          <option value="2020">2020</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="hunt-helper">
+      <div class="hunt-label">
+        💡 İddia eklemek için:
+        <strong>Arama</strong> sekmesinde "<a class="inline-link" data-q="dedik çıktı">dedik çıktı</a>",
+        "<a class="inline-link" data-q="demiştim">demiştim</a>",
+        "<a class="inline-link" data-q="öngörüyorum">öngörüyorum</a>"
+        gibi kelimeler ara, sonuçların yanındaki <strong>✦ İddia</strong> butonuna bas.
+        AI taslak hazırlar, sen onaylar veya düzenlersin.
+      </div>
+    </div>
+
+    <div id="claims-list" class="claims-list"></div>
+    <div id="claims-empty" class="no-results hidden">
+      <p>Bu filtreyle iddia bulunamadı.</p>
+    </div>
+  </main>
+
+  <!-- ADMIN MODAL (yeni/düzenle iddia) -->
+  <div class="modal-overlay hidden" id="admin-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modal-title">Yeni İddia</h3>
+        <button class="modal-close" id="modal-close">×</button>
+      </div>
+      <form id="claim-form" class="modal-form">
+        <input type="hidden" id="cf-id" />
+
+        <label>
+          <span>İddia metni (net ve test edilebilir)</span>
+          <textarea id="cf-text" rows="2" required placeholder="Örn: Esad rejimi devrilecek"></textarea>
+        </label>
+
+        <div class="form-row">
+          <label>
+            <span>Video ID (kaynak)</span>
+            <input type="text" id="cf-video" placeholder="örn: dQw4w9WgXcQ" />
+          </label>
+          <label>
+            <span>Saniye (timecode)</span>
+            <input type="number" id="cf-timecode" min="0" step="1" placeholder="754" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>İddia tarihi</span>
+            <input type="date" id="cf-date" />
+          </label>
+          <label>
+            <span>Konu</span>
+            <select id="cf-category">
+              <option value="">—</option>
+              <option value="siyaset">Siyaset</option>
+              <option value="ekonomi">Ekonomi</option>
+              <option value="dış">Dış politika</option>
+              <option value="sosyal">Sosyal</option>
+              <option value="diğer">Diğer</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Durum</span>
+          <select id="cf-status">
+            <option value="pending">⏳ Bekliyor</option>
+            <option value="realized">✓ Gerçekleşti</option>
+            <option value="failed">✗ Yanlış çıktı</option>
+            <option value="partial">◐ Kısmen</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Sonuç açıklaması (isteğe bağlı)</span>
+          <textarea id="cf-outcome" rows="2" placeholder="Gerçekleşince burayı doldur..."></textarea>
+        </label>
+
+        <label>
+          <span>Sonuç tarihi (isteğe bağlı)</span>
+          <input type="date" id="cf-outcome-date" />
+        </label>
+
+        <label class="auth-label">
+          <span>Admin anahtarı</span>
+          <input type="password" id="cf-key" required placeholder="ADMIN_KEY" />
+        </label>
+
+        <div class="form-actions">
+          <button type="button" class="btn-ghost" id="cf-delete" style="display:none">Sil</button>
+          <button type="button" class="btn-ghost" id="cf-cancel">İptal</button>
+          <button type="submit" class="btn-primary">Kaydet</button>
+        </div>
+        <p id="cf-error" class="form-error"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- YOL HARİTASI SAYFASI -->
+  <main id="tab-roadmap" class="tab hidden">
+    <section class="page-header">
+      <div>
+        <h2>Yol Haritası</h2>
+        <p class="page-subtitle">Yeni başlayanlar için konu bazlı izleme rehberi</p>
+      </div>
+    </section>
+    <div id="roadmap-content" class="roadmap-content">
+      <div class="loading"><div class="spinner"></div><span>Yükleniyor...</span></div>
+    </div>
+  </main>
+
+  <!-- SÖZLÜK SAYFASI -->
+  <main id="tab-glossary" class="tab hidden">
+    <section class="page-header">
+      <div>
+        <h2>Kavram Sözlüğü</h2>
+        <p class="page-subtitle">Kanalın sıkça kullandığı terim ve isimler</p>
+      </div>
+      <input type="text" id="glossary-filter" class="glossary-search" placeholder="Sözlükte ara..." />
+    </section>
+    <div id="glossary-grid" class="glossary-grid">
+      <div class="loading"><div class="spinner"></div><span>Yükleniyor...</span></div>
+    </div>
+  </main>
+
+  <!-- HAKKINDA SAYFASI -->
+  <main id="tab-about" class="tab hidden">
+    <section class="about-content">
+      <div class="about-card">
+        <div class="about-logo">
+          <span class="logo-np big">NP</span>
+        </div>
+        <h2>non paper nedir?</h2>
+        <p>
+          Siyaset, ekonomi, uluslararası ilişkiler ve tarih konularında
+          bağımsız analiz içerikleri üreten bir YouTube kanalıdır.
+        </p>
+        <a
+          class="yt-link"
+          href="https://www.youtube.com/@non_paper"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/>
+          </svg>
+          YouTube Kanalına Git
+        </a>
+      </div>
+
+      <div class="about-card">
+        <h3>Bu Site Hakkında</h3>
+        <ul class="feature-list">
+          <li>
+            <span class="dot"></span>
+            <strong>Transkript Arama</strong> — 906 videonun konuşma metninde kelime arayın, tam dakikasına gidin
+          </li>
+          <li>
+            <span class="dot"></span>
+            <strong>Başlık Arama</strong> — Video başlıklarında arama yapın
+          </li>
+          <li>
+            <span class="dot"></span>
+            <strong>Video Arşivi</strong> — Tüm videoları kronolojik olarak inceleyin
+          </li>
+          <li>
+            <span class="dot"></span>
+            <strong>Timecode Linki</strong> — Arama sonuçları sizi videonun tam o anına götürür
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

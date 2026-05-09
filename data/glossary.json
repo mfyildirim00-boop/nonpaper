@@ -1,0 +1,459 @@
+[
+  {
+    "term": "ACM",
+    "definition": "Kanalda sıkça eleştirilen bir akademisyen/yorumcu. Faizsiz iktisat ve İslami iktisat çerçevesinde non paper'ın karşı çıktığı pozisyonların temsilcisi olarak ele alınır.",
+    "see_also": ["faizsiz iktisat", "modernist müslüman", "İslam iktisadı"],
+    "search_term": "ACM"
+  },
+  {
+    "term": "Özalcılık",
+    "definition": "Turgut Özal'ın siyasi-iktisadi paradigmasını referans alan duruş. Serbest piyasa, dışa açıklık, çoğulculuk, güçlü teşebbüs kültürü ve liyakat. Kanalın temel ekseni.",
+    "see_also": ["Özal", "ANAP", "ordoliberalizm", "24 Ocak Kararları"],
+    "search_term": "Özalcı"
+  },
+  {
+    "term": "Liboş",
+    "definition": "Kanalda kullanılan aşağılayıcı terim: kendini liberal sanıp aslında neokeynesyen / merkez-sol pozisyonlar tutan sahte-liberalleri ifade eder.",
+    "see_also": ["liberalizm", "neokeynesyenlik", "Mahfi Eğilmez"],
+    "search_term": "liboş"
+  },
+  {
+    "term": "Hiperenflasyon",
+    "definition": "Aylık enflasyonun yaklaşık %50'yi aştığı dönem (Cagan ölçütü). Kanal, Türkiye'nin son yıllardaki ekonomik durumunu büyük ölçüde bu çerçevede değerlendirir.",
+    "see_also": ["enflasyon", "Rentenmark", "stagflasyon"],
+    "search_term": "hiperenflasyon"
+  },
+  {
+    "term": "Rentenmark",
+    "definition": "Weimar Almanyası'nın 1923'teki hiperenflasyonu gayrimenkul-bazlı geçici para birimi (Rentenmark) ile sonlandırması. Kanal, Türkiye için sıkça referans verir.",
+    "see_also": ["hiperenflasyon"],
+    "search_term": "Rentenmark"
+  },
+  {
+    "term": "Stagflasyon",
+    "definition": "Yüksek enflasyon ile yüksek işsizliğin/durgunluğun aynı anda yaşanması. 1970'lerin küresel olgusu, kanalda Türkiye için sıkça gündem.",
+    "see_also": ["hiperenflasyon"],
+    "search_term": "stagflasyon"
+  },
+  {
+    "term": "Avusturya İktisat Ekolü",
+    "definition": "Carl Menger, Mises, Hayek çizgisinde gelişen, sübjektif değer teorisi ve serbest piyasayı savunan iktisat ekolü. Kanalın ekonomi çerçevesinin temeli.",
+    "see_also": ["liberalizm", "libertaryenizm", "Mises", "Hayek"],
+    "search_term": "Avusturya"
+  },
+  {
+    "term": "Neokeynesyenlik",
+    "definition": "Modern Keynes'çi makro ekonomi okulu. Kanal, Türkiye'deki müesses iktisat söyleminin neokeynesyen olduğunu ve bunun hiperenflasyonu çözemeyeceğini savunur.",
+    "see_also": ["Keynesçilik", "Mahfi Eğilmez", "liboş"],
+    "search_term": "neokeynes"
+  },
+  {
+    "term": "Ordoliberalizm",
+    "definition": "Almanya kökenli, devletin piyasa kurallarını koruyup rekabeti güvence altına aldığı liberal ekol. Sosyal piyasa ekonomisi modeli. Kanal Türkiye için bir öneri olarak sıkça anar.",
+    "see_also": ["liberalizm", "Özalcılık"],
+    "search_term": "ordoliberal"
+  },
+  {
+    "term": "Monetarizm",
+    "definition": "Para arzının ekonomide birincil faktör olduğunu savunan Friedman ekolü. Kanalda merkez bankası bağımsızlığı tartışmalarında geçer.",
+    "see_also": ["Avusturya", "neokeynes"],
+    "search_term": "monetar"
+  },
+  {
+    "term": "Liberalizm",
+    "definition": "Bireysel özgürlükler, sınırlı devlet, hukuk devleti, serbest piyasa ilkelerine dayanan siyasi-iktisadi gelenek. Kanal sahici/klasik liberalizmi savunur.",
+    "see_also": ["libertaryenizm", "minarşizm", "Özalcılık"],
+    "search_term": "liberalizm"
+  },
+  {
+    "term": "Libertaryenizm",
+    "definition": "Devletin minimal düzeyde tutulmasını savunan radikal liberal akım. Kanalda ifade hürriyeti, mülkiyet ve gönüllü değişim zemininde tartışılır.",
+    "see_also": ["minarşizm", "liberalizm", "Avusturya"],
+    "search_term": "liberteryen"
+  },
+  {
+    "term": "Minarşizm",
+    "definition": "Devletin yalnızca güvenlik, adalet ve dış savunmaya indirgendiği 'asgari devlet' anlayışı. Kanalın ideal devlet kurgusuna yakın bir pozisyon.",
+    "see_also": ["libertaryenizm", "liberalizm"],
+    "search_term": "minarşizm"
+  },
+  {
+    "term": "İttihatçılık",
+    "definition": "İttihat ve Terakki Cemiyeti'nin siyasi geleneği. Kanal, bu geleneği milliyetçi-modernleştirici bir damar olarak olumlar; Atatürk'ü de bu çizginin doğal devamı sayar.",
+    "see_also": ["Atatürk", "Kemalizm", "Türk milliyetçiliği"],
+    "search_term": "İttihatçı"
+  },
+  {
+    "term": "Kemalizm",
+    "definition": "Mustafa Kemal'in altı oku (cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık) etrafında kurgulanan ideoloji. Kanal eleştirel ama tarihsel bağlamda olumlayıcı yaklaşır.",
+    "see_also": ["İttihatçılık", "Atatürk"],
+    "search_term": "Kemalizm"
+  },
+  {
+    "term": "Mavi Vatan",
+    "definition": "Türkiye'nin Doğu Akdeniz, Ege ve Karadeniz'deki deniz yetki alanlarını kapsayan jeopolitik doktrin. Kanalda hem savunulur hem uygulanması eleştirilir.",
+    "see_also": ["dış politika", "Libya", "KKTC"],
+    "search_term": "Mavi Vatan"
+  },
+  {
+    "term": "AKP",
+    "definition": "Adalet ve Kalkınma Partisi. 2002'den beri iktidarda. Kanal AKP'nin ekonomi ve dış politikasını sıkı denetler, eleştirel bir muhasebe yapar.",
+    "see_also": ["Erdoğan", "Cumhur İttifakı"],
+    "search_term": "AKP"
+  },
+  {
+    "term": "MHP",
+    "definition": "Milliyetçi Hareket Partisi. Cumhur İttifakı'nın bileşeni. Kanalın milliyetçilik konusundaki ayrımı: Türk milliyetçiliği ≠ MHP konjonktürü.",
+    "see_also": ["Bahçeli", "Türk milliyetçiliği"],
+    "search_term": "MHP"
+  },
+  {
+    "term": "CHP",
+    "definition": "Cumhuriyet Halk Partisi. Kanal CHP'yi tarihsel İttihatçı kökle bugünkü neokeynesyen-sol kimlik arasındaki çelişkide eleştirel inceler.",
+    "see_also": ["Kılıçdaroğlu", "Özgür Özel", "İmamoğlu"],
+    "search_term": "CHP"
+  },
+  {
+    "term": "İYİ Parti",
+    "definition": "2017'de kurulan merkez sağ-milliyetçi parti. Kanal, partinin sağdan sola kaymasını ve etkisinin erimesini sıkça analiz eder.",
+    "see_also": ["Akşener", "Millet İttifakı"],
+    "search_term": "İYİ Parti"
+  },
+  {
+    "term": "Anavatan Partisi (ANAP)",
+    "definition": "Turgut Özal'ın 1983'te kurduğu siyasi parti. Kanal sahibi parti süreçlerinde aktif rol almıştır; partinin yeniden ayağa kaldırılma çabaları önemli bir gündem.",
+    "see_also": ["Özal", "Özalcılık"],
+    "search_term": "Anavatan"
+  },
+  {
+    "term": "BBP",
+    "definition": "Büyük Birlik Partisi. Cumhur İttifakı bileşeni. Kanal milliyetçi-muhafazakâr cephenin parçaları olarak değerlendirir.",
+    "see_also": ["Cumhur İttifakı", "MHP"],
+    "search_term": "BBP"
+  },
+  {
+    "term": "HDP / DEM Parti",
+    "definition": "Halkların Demokratik Partisi ve devamı DEM Parti. Kürt siyasal hareketinin parlamentodaki temsilcisi. Kanalın PKK-HDP ilişkisi analizleri sık.",
+    "see_also": ["PKK", "Demirtaş", "Çözüm Süreci"],
+    "search_term": "HDP"
+  },
+  {
+    "term": "Yeniden Refah Partisi",
+    "definition": "Fatih Erbakan'ın liderliğindeki Milli Görüş çizgisi parti. Kanal seçim performansını sıkça öngörmüştür.",
+    "see_also": ["Saadet Partisi", "Milli Görüş"],
+    "search_term": "yeniden refah"
+  },
+  {
+    "term": "Zafer Partisi",
+    "definition": "Ümit Özdağ'ın 2021'de kurduğu parti. Sığınmacı politikaları üzerine yoğunlaşır. Kanal etkisi ve oy potansiyelini sıkça analiz eder.",
+    "see_also": ["Özdağ", "ATA İttifakı"],
+    "search_term": "Zafer Partisi"
+  },
+  {
+    "term": "Cumhur İttifakı",
+    "definition": "AKP-MHP-BBP merkezli iktidar bloku. Kanalda sürekli takip edilen, performansı eleştirel değerlendirilen koalisyon.",
+    "see_also": ["Millet İttifakı", "AKP", "MHP"],
+    "search_term": "Cumhur İttifakı"
+  },
+  {
+    "term": "Millet İttifakı",
+    "definition": "CHP-İYİ Parti merkezli muhalefet bloku (Altılı Masa). Kanal bunu 'çakma bir model' olarak nitelendirir.",
+    "see_also": ["Cumhur İttifakı", "Altılı Masa", "Kılıçdaroğlu"],
+    "search_term": "Millet İttifakı"
+  },
+  {
+    "term": "Altılı Masa",
+    "definition": "2022-2023 sürecinde CHP-İYİ-DEVA-Gelecek-SP-DP'nin oluşturduğu altı partili müzakere yapısı. Kanal yapının kaybedeceğini önceden öngörmüştür.",
+    "see_also": ["Millet İttifakı"],
+    "search_term": "Altılı Masa"
+  },
+  {
+    "term": "Erdoğan",
+    "definition": "Recep Tayyip Erdoğan. AKP genel başkanı, Cumhurbaşkanı. Kanalın siyasal analizinin merkezindeki figürlerden biri.",
+    "see_also": ["AKP"],
+    "search_term": "Erdoğan"
+  },
+  {
+    "term": "Bahçeli",
+    "definition": "Devlet Bahçeli. MHP genel başkanı. Kanalın 'Türk siyasetinin manevra ustası' olarak sık ele aldığı figür.",
+    "see_also": ["MHP"],
+    "search_term": "Bahçeli"
+  },
+  {
+    "term": "Kılıçdaroğlu",
+    "definition": "Kemal Kılıçdaroğlu. 2010-2023 CHP genel başkanı, 2023 cumhurbaşkanı adayı. Kanal, kongre ve adaylık süreçlerini sıkça öngörmüştür.",
+    "see_also": ["CHP", "Altılı Masa"],
+    "search_term": "Kılıçdaroğlu"
+  },
+  {
+    "term": "Özgür Özel",
+    "definition": "2023'ten itibaren CHP genel başkanı. Kanal, partideki kongre değişimini ve sonrasını uzun süre öngörmüştür.",
+    "see_also": ["CHP"],
+    "search_term": "Özgür Özel"
+  },
+  {
+    "term": "Akşener",
+    "definition": "Meral Akşener. İYİ Parti'nin kurucu lideri. Kanal partinin çöküşünü adım adım analiz etmiştir.",
+    "see_also": ["İYİ Parti"],
+    "search_term": "Akşener"
+  },
+  {
+    "term": "Atatürk",
+    "definition": "Türkiye Cumhuriyeti'nin kurucusu. Kanal Atatürk'ü İttihatçı geleneğin doğal devamı olarak konumlandırır; tarihsel tahrifatlara karşı sık eleştiri yöneltir.",
+    "see_also": ["İttihatçılık", "Kemalizm", "İnönü"],
+    "search_term": "Atatürk"
+  },
+  {
+    "term": "İnönü",
+    "definition": "İsmet İnönü. Kanalda Atatürk'ün politikalarına ihanet eden bir figür olarak değerlendirilir; sert eleştirilerin odağındadır.",
+    "see_also": ["Atatürk"],
+    "search_term": "İnönü"
+  },
+  {
+    "term": "Özal",
+    "definition": "Turgut Özal. Türkiye'nin 8. Cumhurbaşkanı, ANAP'ın kurucusu, 24 Ocak Kararları'nın mimarı. Kanalın referans aldığı tarihi figür.",
+    "see_also": ["Özalcılık", "ANAP", "24 Ocak Kararları"],
+    "search_term": "Özal"
+  },
+  {
+    "term": "Menderes",
+    "definition": "Adnan Menderes. Demokrat Parti'nin lideri, Türkiye'nin demokrasi tarihinde dönüm noktası. Kanal Özal-Menderes-Demirel hattını özetler.",
+    "see_also": ["Demokrat Parti", "Özal"],
+    "search_term": "Menderes"
+  },
+  {
+    "term": "Demirel",
+    "definition": "Süleyman Demirel. Adalet Partisi/Doğru Yol lideri, 9. Cumhurbaşkanı. Kanal Özalcılık-Demirelcilik karşılaştırmaları yapar.",
+    "see_also": ["Özal", "merkez sağ"],
+    "search_term": "Demirel"
+  },
+  {
+    "term": "24 Ocak Kararları",
+    "definition": "1980 yılında Süleyman Demirel hükümetinin (mimarı: Turgut Özal) ilan ettiği serbest piyasaya geçiş paketi. Türk ekonomi tarihinin dönüm noktası.",
+    "see_also": ["Özal", "Özalcılık"],
+    "search_term": "24 Ocak"
+  },
+  {
+    "term": "Süreç (Çözüm)",
+    "definition": "2013-2015 arası AKP hükümeti ile PKK arasındaki müzakere süreci. Kanal sürecin başarısızlığını ve sonuçlarını sürekli referans alır.",
+    "see_also": ["Terörsüz Türkiye", "PKK", "HDP"],
+    "search_term": "Çözüm Süreci"
+  },
+  {
+    "term": "Terörsüz Türkiye Süreci",
+    "definition": "PKK silahsızlanması üzerinden 2024-2025'te başlayan müzakere süreci. Kanal süreci eleştirel-şüpheci bir gözle takip eder.",
+    "see_also": ["Çözüm Süreci", "PKK"],
+    "search_term": "Terörsüz Türkiye"
+  },
+  {
+    "term": "PKK",
+    "definition": "Kürdistan İşçi Partisi. Türkiye'nin terör örgütü olarak tanımladığı yapı. Kanal PKK'nın siyasi-askeri faaliyetlerini sürekli analiz eder.",
+    "see_also": ["SDG", "HDP", "Çözüm Süreci"],
+    "search_term": "PKK"
+  },
+  {
+    "term": "SDG",
+    "definition": "Suriye Demokratik Güçleri. ABD destekli, PKK'nın Suriye uzantısı YPG ağırlıklı yapı. Kanal Türkiye'nin sınır politikası bağlamında analiz eder.",
+    "see_also": ["PKK", "Suriye", "YPG"],
+    "search_term": "SDG"
+  },
+  {
+    "term": "Esad",
+    "definition": "Beşar Esad, Suriye'nin eski cumhurbaşkanı. Kanal rejimin devrileceğini yıllarca önceden öngörmüş ve Aralık 2024'te bu öngörü gerçekleşmiştir.",
+    "see_also": ["Suriye", "HTŞ"],
+    "search_term": "Esad"
+  },
+  {
+    "term": "HTŞ",
+    "definition": "Hayat Tahrir el-Şam. 2024 Aralık'ta Esad rejimini deviren Suriyeli muhalefet koalisyonu. Kanal sürecin önündeki belirsizlikleri irdeler.",
+    "see_also": ["Esad", "Suriye"],
+    "search_term": "HTŞ"
+  },
+  {
+    "term": "Politik doğruculuk",
+    "definition": "Söylemde kabul edilebilir sınırları daraltan, eleştiriyi 'nezaket' adına engelleyen kültürel akım. Kanal sıkça eleştirir.",
+    "see_also": ["liboş", "modernist müslüman", "cancel culture"],
+    "search_term": "politik doğru"
+  },
+  {
+    "term": "Cancel Culture",
+    "definition": "Kabul edilmeyen görüş ya da kişileri sosyal/medya yoluyla 'iptal etme' pratiği. Kanal post-truth dönemin bir tezahürü olarak ele alır.",
+    "see_also": ["politik doğruculuk", "post-truth"],
+    "search_term": "cancel"
+  },
+  {
+    "term": "Modernist Müslüman",
+    "definition": "Geleneksel İslam yorumundan kopmuş, modern Batılı değerlerle uzlaşmış müslüman tipini eleştirel olarak tanımlamak için kullanılır.",
+    "see_also": ["politik doğruculuk", "ACM"],
+    "search_term": "modernist"
+  },
+  {
+    "term": "Türk milliyetçiliği",
+    "definition": "Kanalın savunduğu sivil ve kültürel milliyetçilik. Etnik ya da militan biçimlerden ayrılır; vatandaşlık temellidir.",
+    "see_also": ["İttihatçılık", "MHP"],
+    "search_term": "Türk milliyetçi"
+  },
+  {
+    "term": "Turancılık",
+    "definition": "Tüm Türk halklarının kültürel-siyasi birliğini hedefleyen akım. Kanal somut bir 'Türk Etki Çeperi' kavramı çerçevesinde değerlendirir.",
+    "see_also": ["Türk milliyetçiliği", "Türk Devletleri Teşkilatı"],
+    "search_term": "Turancılık"
+  },
+  {
+    "term": "Karabağ",
+    "definition": "Azerbaycan-Ermenistan'ın çatıştığı, 2020'de Azerbaycan'ın geri aldığı bölge. Kanal süreci ve Türkiye'nin rolünü sıkça analiz etmiştir.",
+    "see_also": ["Azerbaycan", "Mavi Vatan"],
+    "search_term": "Karabağ"
+  },
+  {
+    "term": "Mahfi Eğilmez",
+    "definition": "Türk neokeynesyen iktisat söyleminin temsilcisi olarak kanal tarafından sıkça eleştirilen iktisatçı.",
+    "see_also": ["neokeynes", "liboş"],
+    "search_term": "Mahfi"
+  },
+  {
+    "term": "Daron Acemoğlu",
+    "definition": "MIT iktisatçısı, kurumsal iktisat yaklaşımı. Kanal kritik incelemeler yapmıştır.",
+    "see_also": ["liberal demokrasi"],
+    "search_term": "Acemoğlu"
+  },
+  {
+    "term": "Mehmet Şimşek",
+    "definition": "Ekonomi politikası yöneticisi. Kanal, geri dönüş ihtimallerini ve etkilerini sürekli takip etmiştir.",
+    "see_also": ["ekonomi politikası"],
+    "search_term": "Şimşek"
+  },
+  {
+    "term": "Demirtaş",
+    "definition": "Selahattin Demirtaş. HDP eski lideri. Kanal tahliye ve yeniden siyasete dönüş tartışmalarını yıllardır izlemiştir.",
+    "see_also": ["HDP", "Çözüm Süreci"],
+    "search_term": "Demirtaş"
+  },
+  {
+    "term": "İmamoğlu",
+    "definition": "Ekrem İmamoğlu. İstanbul Büyükşehir Belediye Başkanı, CHP'nin 2024'te öne çıkan figürü. Kanal siyasi yörüngesini sıkça analiz eder.",
+    "see_also": ["CHP"],
+    "search_term": "İmamoğlu"
+  },
+  {
+    "term": "Özdağ",
+    "definition": "Ümit Özdağ. Zafer Partisi lideri. Kanal partinin 2023 sürecindeki manevralarını analiz etmiştir.",
+    "see_also": ["Zafer Partisi"],
+    "search_term": "Özdağ"
+  },
+  {
+    "term": "Trump",
+    "definition": "Donald Trump. ABD'nin 45 ve 47. başkanı. Kanal 2024'teki dönüşünü öngörmüş, dış politika sonuçlarını analiz etmiştir.",
+    "see_also": ["ABD", "MAGA"],
+    "search_term": "Trump"
+  },
+  {
+    "term": "NATO",
+    "definition": "Kuzey Atlantik Antlaşması Örgütü. Kanal Türkiye'nin NATO içindeki konumu ve İsveç/Finlandiya katılım pazarlıklarını sıkça analiz eder.",
+    "see_also": ["AB", "ABD", "dış politika"],
+    "search_term": "NATO"
+  },
+  {
+    "term": "AB Süreci",
+    "definition": "Türkiye'nin Avrupa Birliği üyelik süreci. Kanal 'gerçekçi AB projeksiyonu' adında bir model önerir; süreci sonlandırarak fayda sağlamayı savunur.",
+    "see_also": ["dış politika"],
+    "search_term": "AB"
+  },
+  {
+    "term": "BRICS",
+    "definition": "Brezilya-Rusya-Hindistan-Çin-Güney Afrika ekonomi kümelenmesi. Kanal Türkiye'nin BRICS'e karşı tutumunu Özalcı çerçevede tartışır.",
+    "see_also": ["dış politika", "çok kutupluluk"],
+    "search_term": "BRICS"
+  },
+  {
+    "term": "İslam İktisadı",
+    "definition": "Faizsiz finans, sözde-şeri kurallar etrafında kurulan iktisat kurgusu. Kanal eleştirel olarak ele alır; Avusturya ekolünden ayırır.",
+    "see_also": ["ACM", "faizsiz iktisat"],
+    "search_term": "İslam İktisadı"
+  },
+  {
+    "term": "KKTC",
+    "definition": "Kuzey Kıbrıs Türk Cumhuriyeti. Kanal cumhurbaşkanlığı seçimleri ve federasyon-iki devlet tartışmalarını sıkça takip eder.",
+    "see_also": ["Mavi Vatan", "Kıbrıs"],
+    "search_term": "KKTC"
+  },
+  {
+    "term": "Liyakat",
+    "definition": "Devlet yönetiminde ehliyet ve adaletin merkezde olması ilkesi. Özalcı paradigmanın anahtar kavramlarından.",
+    "see_also": ["Özalcılık"],
+    "search_term": "liyakat"
+  },
+  {
+    "term": "Çok kutupluluk",
+    "definition": "ABD-Çin-AB-Rusya-Türkiye gibi güç merkezli yeni dünya düzeni anlayışı. Kanal Türkiye'nin pozisyonlanmasını sürekli tartışır.",
+    "see_also": ["dış politika", "BRICS"],
+    "search_term": "çok kutuplu"
+  },
+  {
+    "term": "Post-truth",
+    "definition": "Olguların ikinci plana atıldığı, duygu ve önyargının yön verdiği siyasi-medya iklimi. Kanal cancel kültürüyle birlikte ele alır.",
+    "see_also": ["politik doğruculuk", "cancel culture"],
+    "search_term": "post-truth"
+  },
+
+  {
+    "term": "Futurology (Seri)",
+    "definition": "Kanalın seçim tahminleri serisi. Türkiye ve dünyadaki seçimleri öngörmeye dönük 60+ bölümlük format.",
+    "see_also": ["dedik çıktı"],
+    "search_term": "futurology"
+  },
+  {
+    "term": "Hasbihal (Seri)",
+    "definition": "Kanalın gündem-değerlendirme ve sohbet formatındaki canlı yayın serisi.",
+    "see_also": [],
+    "search_term": "hasbihal"
+  },
+  {
+    "term": "Cato Mektupları (Seri)",
+    "definition": "Kanalın sağ-sol kavramlarını, ideolojileri ve günümüz siyasetini tartıştığı uzun-soluklu seri.",
+    "see_also": ["liberalizm", "sağ-sol"],
+    "search_term": "cato mektupları"
+  },
+  {
+    "term": "World Agenda Politics (Seri)",
+    "definition": "Kanalın İngilizce ve Türkçe ortak yayın formatı; dünya gündemini Özalcı bakışla işleyen analiz serisi.",
+    "see_also": ["dış politika", "futurology"],
+    "search_term": "world agenda"
+  },
+  {
+    "term": "Ramazan Sohbetleri (Seri)",
+    "definition": "Kanalın Ramazan ayında yayınladığı din-siyaset karışımı sohbet serisi (20+ bölüm).",
+    "see_also": [],
+    "search_term": "ramazan sohbet"
+  },
+  {
+    "term": "Algı Ötesi / Saklı Hakikatler (Seri)",
+    "definition": "Kanalın tarih tahrifatına ve dezenformasyona karşı yaptığı 'bilgi-eleştiri' serileri.",
+    "see_also": ["Atatürk", "İttihatçılık"],
+    "search_term": "saklı hakikat"
+  },
+  {
+    "term": "Yarının Türkiyesi (Seri)",
+    "definition": "Kanalın gelecek projeksiyonu, ideolojik program çerçevesi ve ulusal vizyon önerilerini topladığı seri.",
+    "see_also": ["Özalcılık"],
+    "search_term": "yarının türkiyesi"
+  },
+  {
+    "term": "Dünya Gündemi (Seri)",
+    "definition": "Dünya çapındaki güncel olayları haftalık formatta ele alan analiz serisi.",
+    "see_also": ["world agenda", "futurology"],
+    "search_term": "dünya gündemi"
+  },
+  {
+    "term": "Türkiye Gündemi (Seri)",
+    "definition": "Türkiye'deki güncel siyasi gelişmeleri haftalık formatta analiz eden seri.",
+    "see_also": [],
+    "search_term": "türkiye gündemi"
+  },
+  {
+    "term": "Gerek Var Mı? (Seri)",
+    "definition": "Devlet kurumları (muhtarlıklar, belediyeler, parlamento, anaokulları, eczacılık vs.) hakkında sorgulayıcı bölümler.",
+    "see_also": ["minarşizm", "Özalcılık"],
+    "search_term": "gerek var mı"
+  }
+]
